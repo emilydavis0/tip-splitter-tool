@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tip Splitter Tool</title>
+<style>
+body{font-family:Arial;background:#eff6ff;padding:25px}
+main{max-width:430px;margin:auto;background:white;padding:25px;border-radius:12px}
+input,button{width:100%;padding:12px;margin:9px 0;box-sizing:border-box}
+button{background:#2563eb;color:white;border:0;cursor:pointer}
+#result{background:#dbeafe;padding:15px;border-radius:8px}
+</style>
+</head>
+<body>
+<main>
+<h1>Tip Splitter Tool</h1>
+<label>Bill Amount</label>
+<input id="bill" type="number" min="0" step="any" placeholder="Enter bill amount">
+<label>Tip Percentage</label>
+<input id="tip" type="number" min="0" max="100" value="10">
+<label>Number of People</label>
+<input id="people" type="number" min="1" step="1" value="2">
+<button id="calculate">Split Bill</button>
+<div id="result">Your calculation will appear here.</div>
+</main>
+<script>
+const bill=document.getElementById("bill");
+const tip=document.getElementById("tip");
+const people=document.getElementById("people");
+const result=document.getElementById("result");
+
+document.getElementById("calculate").onclick=()=>{
+const b=Number(bill.value);
+const t=Number(tip.value);
+const p=Number(people.value);
+if(bill.value===""||tip.value===""||people.value===""||
+!Number.isFinite(b)||!Number.isFinite(t)||
+b<=0||t<0||t>100||!Number.isInteger(p)||p<1){
+result.textContent="Enter valid bill, tip and people values.";
+return;
+}
+const tipAmount=b*t/100;
+const total=b+tipAmount;
+result.textContent=
+"Tip Amount: "+tipAmount.toFixed(2)+
+" | Total Bill: "+total.toFixed(2)+
+" | Each Person Pays: "+(total/p).toFixed(2);
+};
+</script>
+</main>
+</body>
+</html>
