@@ -1,1 +1,12 @@
-# tip-splitter-tool
+# Tip Splitter Tool
+
+A simple tool for splitting restaurant bills.
+
+## Features
+- Enter total bill
+- Set tip percentage
+- Enter number of people
+- Calculate individual payments
+
+## Purpose
+To make sharing restaurant bills easier.
