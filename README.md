@@ -10,3 +10,5 @@ A simple tool for splitting restaurant bills.
 
 ## Purpose
 To make sharing restaurant bills easier.
+## Usage
+Enter the bill amount, tip percentage, and number of people to split the payment.
