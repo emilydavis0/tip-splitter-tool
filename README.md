@@ -12,3 +12,5 @@ A simple tool for splitting restaurant bills.
 To make sharing restaurant bills easier.
 ## Usage
 Enter the bill amount, tip percentage, and number of people to split the payment.
+## Example
+Split a $100 bill with a 10% tip among four people.
