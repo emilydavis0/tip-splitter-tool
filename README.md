@@ -16,3 +16,6 @@ Enter the bill amount, tip percentage, and number of people to split the payment
 Split a $100 bill with a 10% tip among four people.
 ## Project Goals
 Make shared bill and tip calculations convenient.
+## Key Benefits
+- Easy bill splitting
+- Convenient payment calculations
