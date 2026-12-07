@@ -19,3 +19,5 @@ Make shared bill and tip calculations convenient.
 ## Key Benefits
 - Easy bill splitting
 - Convenient payment calculations
+## Future Improvements
+- Add customizable payment splitting options.
