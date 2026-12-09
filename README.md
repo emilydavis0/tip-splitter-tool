@@ -21,3 +21,5 @@ Make shared bill and tip calculations convenient.
 - Convenient payment calculations
 ## Future Improvements
 - Add customizable payment splitting options.
+## Usage Tips
+Confirm the number of people before splitting the bill.
